@@ -11,14 +11,6 @@
     - hci
     - graphs
   image: /images/thumbnails/Fuerst-et-al_Lexplorer_Thumbnail.png
-- id: doi:10.48550/arXiv.2608.07705
-  type: preprint
-  date: '2026-01-01'
-  title: "Protecting Patient Privacy in Clinical Foundation Models: Technical and Legal Perspectives"
-  tags:
-    - law
-    - ai/ml
-  description: "We propose a two-dimensional framework to assess privacy risks in clinical foundation models."
 - id: doi:10.48550/arXiv.2508.15929
   title: Low-Dimensional Embeddings of High-Dimensional Data
   date: '2025-01-01'
@@ -122,6 +114,15 @@
 # JOURNAL ARTICLES
 # - id: doi:
 #   type: journal
+- id: doi:10.1126/science.aeh8575
+  type: journal
+  date: '2026-01-01'
+  publisher: Science
+  title: "Protecting Patient Privacy in Clinical Foundation Models: Technical and Legal Perspectives"
+  tags:
+    - law
+    - ai/ml
+  description: "We propose a two-dimensional framework to assess privacy risks in clinical foundation models."
 - id: doi:10.1140/epjb/s10051-026-01178-3
   type: journal
   date: '2026-01-01'

@@ -20,28 +20,6 @@
   image: /images/thumbnails/Fuerst-et-al_Lexplorer_Thumbnail.png
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2608.07705
-  title: 'Protecting Patient Privacy in Clinical Foundation Models: Technical and
-    Legal Perspectives'
-  authors:
-  - Sana Tonekaboni
-  - Lena Stempfle
-  - Sasha Ronaghi
-  - Corinna Coupette
-  - I. Glenn Cohen
-  - Emily Alsentzer
-  - Marzyeh Ghassemi
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcjfx3
-  type: preprint
-  tags:
-  - law
-  - ai/ml
-  description: We propose a two-dimensional framework to assess privacy risks in clinical
-    foundation models.
-  plugin: sources.py
-  file: sources.yaml
 - id: doi:10.48550/arXiv.2508.15929
   title: Low-Dimensional Embeddings of High-Dimensional Data
   authors:
@@ -305,6 +283,28 @@
   tags:
   - tcs
   - graphs
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1126/science.aeh8575
+  title: 'Protecting Patient Privacy in Clinical Foundation Models: Technical and
+    Legal Perspectives'
+  authors:
+  - Sana Tonekaboni
+  - Lena Stempfle
+  - Sasha Ronaghi
+  - Corinna Coupette
+  - I. Glenn Cohen
+  - Emily Alsentzer
+  - Marzyeh Ghassemi
+  publisher: Science
+  date: '2026-01-01'
+  link: https://doi.org/hczwpv
+  type: journal
+  tags:
+  - law
+  - ai/ml
+  description: We propose a two-dimensional framework to assess privacy risks in clinical
+    foundation models.
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1140/epjb/s10051-026-01178-3
